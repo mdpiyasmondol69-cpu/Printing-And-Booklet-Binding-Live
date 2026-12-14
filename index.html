@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booklet Stapling Machine for Commercial Print Shops | SMC</title>
+<meta name="description" content="Choose a booklet stapling machine for brochures and catalogs. Compare saddle stitching, specifications and sample testing before you request a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#092C4C;--navy2:#061F37;--navy3:#124270;--red:#BA2221;--red-d:#961A19;--red2:#FF8A82;
+  --ink:#1B2631;--mute:#4A5866;--line:#D5DCE3;--soft:#F2F4F7;--tint:#FBEFEF;--steel:#6F8193;
+  --on-dark:#E4EBF2;--on-dark-2:#BFCCDA;--on-dark-3:#9DB1C4;--rule-dark:#1D4163;--link:#12598E;--link-dark:#9ECDF3;
+  --t-meta:.75rem;--t-sm:.875rem;--t-body:1rem;--t-lg:1.125rem;
+  --r-s:4px;--r:6px;--shadow:0 1px 2px rgba(6,31,55,.07),0 14px 30px -22px rgba(6,31,55,.4);
+  --ease:cubic-bezier(.16,1,.3,1);--max:1320px;
+  --font:"Roboto","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-size:var(--t-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:var(--link)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 22px;border-radius:var(--r-s);font:inherit;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-line{background:#fff;color:var(--navy);border-color:var(--line)}.btn-line:hover{border-color:var(--navy)}
+:focus-visible{outline:3px solid #FFB3AE;outline-offset:2px}
+.sec :focus-visible{outline-color:var(--navy3)}
+
+/* ===== topbar + header (same as the Resources page) ===== */
+.topbar{background:var(--navy2);font-size:var(--t-meta)}
+.topbar .wrap{display:flex;justify-content:flex-end;gap:22px}
+.topbar a{color:var(--on-dark-2);text-decoration:none;padding:9px 0;min-height:36px}
+.topbar a:hover{color:#fff}
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;position:relative}
+.logo{display:inline-flex;align-items:center}
+.logo img{height:32px;width:auto}
+nav.main ul{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:10px 14px;font-weight:600;font-size:.95rem;color:var(--navy);text-decoration:none;border-radius:var(--r-s)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--red);background:var(--tint)}
+nav.main a[aria-current]{box-shadow:inset 0 -2px 0 var(--red)}
+nav.main a.btn-red{color:#fff;margin-left:8px;background:var(--red)}
+nav.main a.btn-red:hover{background:var(--red-d);color:#fff}
+.menu-btn{display:none;min-height:44px;min-width:44px;padding:8px 14px;background:#fff;border:1px solid var(--line);border-radius:var(--r-s);font:inherit;font-weight:600;color:var(--navy);cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--red)}
+
+/* ===== hero ===== */
+.hero{background:radial-gradient(1100px 520px at 85% -10%,var(--navy3) 0,transparent 60%),linear-gradient(180deg,var(--navy) 0,var(--navy2) 100%);color:var(--on-dark);padding:30px 0 72px;position:relative;overflow:hidden}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 34px;padding:0;font-size:var(--t-sm);color:var(--on-dark-3)}
+.crumb li+li::before{content:"/";margin-right:8px;color:var(--steel)}
+.crumb a{color:var(--on-dark-2);text-decoration:none}.crumb a:hover{color:#fff}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font-size:var(--t-meta);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+.hero .eyebrow{color:var(--red2)}
+.hero h1{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;font-weight:700;letter-spacing:-.01em;margin:0 0 20px;color:#fff;text-wrap:balance}
+.hero p{font-size:var(--t-lg);line-height:1.6;color:var(--on-dark);margin:0 0 16px;max-width:60ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--rule-dark);list-style:none;font-size:var(--t-sm);color:var(--on-dark-2)}
+.hero-facts b{display:block;color:#fff;font-size:var(--t-lg);font-weight:700}
+.player{position:relative;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);border:1px solid var(--rule-dark)}
+.reel{aspect-ratio:16/9}
+.film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s var(--ease)}
+.film.on{opacity:1}
+.player .rec{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;background:rgba(6,31,55,.72);color:#fff;font-size:var(--t-meta);font-weight:600;letter-spacing:.06em;padding:6px 10px;border-radius:99px;backdrop-filter:blur(6px)}
+.rec i{width:8px;height:8px;border-radius:50%;background:var(--red2);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:12px}
+.tab{background:transparent;border:0;border-top:3px solid var(--rule-dark);color:var(--on-dark-3);text-align:left;padding:12px 14px 4px 0;font:inherit;cursor:pointer;min-height:44px;transition:color .25s,border-color .25s}
+.tab b{display:block;font-weight:600;font-size:var(--t-sm);color:inherit}
+.tab span{font-size:var(--t-meta)}
+.tab:hover{color:#fff}
+.tab[aria-selected="true"]{border-color:var(--red);color:#fff}
+
+/* ===== index bar ===== */
+nav.index{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:72px;z-index:50}
+nav.index .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.index a{white-space:nowrap;padding:14px 14px;font-size:var(--t-sm);font-weight:600;color:var(--mute);text-decoration:none;border-bottom:2px solid transparent;min-height:44px}
+nav.index a:hover{color:var(--navy)}
+nav.index a.cur{color:var(--navy);border-color:var(--red)}
+
+/* ===== sections ===== */
+.sec{padding:88px 0}
+.sec.soft{background:var(--soft)}
+.sec-head{max-width:820px;margin:0 0 44px}
+.sec h2{font-size:clamp(1.6rem,2.6vw,2.25rem);line-height:1.18;font-weight:700;color:var(--navy);margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.sec h3{font-size:1.25rem;line-height:1.3;font-weight:600;color:var(--navy);margin:0 0 10px}
+.sec p{margin:0 0 14px;max-width:72ch}
+.lead{font-size:var(--t-lg);color:var(--mute)}
+.reveal{opacity:1;transform:none}
+
+/* group labels */
+.group{display:flex;align-items:center;gap:14px;margin:48px 0 18px}
+.group:first-of-type{margin-top:0}
+.group span{font-size:var(--t-sm);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.group::after{content:"";flex:1;height:1px;background:var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .4s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-3px);border-color:#b5c2cf}
+.card .media{position:relative;aspect-ratio:16/10;background:#e9edf1;overflow:hidden}
+.card .media img,.card .media video{width:100%;height:100%;object-fit:cover}
+.card .media.fit img{object-fit:contain;background:#eef1f4}
+.card .media.pad{background:var(--navy);display:grid;place-items:center}
+.card .media.pad img{height:auto;width:92%;object-fit:contain;border-radius:3px}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card .eyebrow{margin-bottom:8px}
+.card p{font-size:var(--t-body);color:var(--mute);margin:0 0 16px}
+.card .links{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.card .links a{font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:32px}
+.card .links a::after{content:"→";transition:transform .25s var(--ease)}
+.card .links a:hover::after{transform:translateX(4px)}
+.card .links a:hover{text-decoration:underline}
+.live{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:7px;background:rgba(6,31,55,.74);color:#fff;font-size:var(--t-meta);font-weight:600;letter-spacing:.06em;padding:5px 10px;border-radius:99px}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--red2);animation:blink 1.2s infinite}
+
+/* tables */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:var(--t-body)}
+th,td{padding:14px 16px;text-align:center;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:600;border-bottom:0}
+tbody th{background:var(--soft);color:var(--navy);font-weight:600;text-align:center}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#f8fafc}
+.note{font-size:var(--t-sm);color:var(--mute);margin-top:16px;max-width:80ch}
+
+.cmp-grid{display:grid;grid-template-columns:1fr 340px;gap:36px;align-items:start;margin-bottom:34px}
+.fig{margin:0;border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.fig img{width:100%;height:auto}
+.fig figcaption{padding:10px 14px;font-size:var(--t-sm);color:var(--mute);border-top:1px solid var(--line)}
+
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.panel p{max-width:none}
+.panel .tbl{margin:18px 0;box-shadow:none}
+.panel table{min-width:0}
+.linklist{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.linklist a{font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center;gap:6px}
+.linklist a::after{content:"→"}
+.linklist a:hover{text-decoration:underline}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 6px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;font-size:var(--t-sm);color:var(--mute)}
+.steps li::before{content:counter(s);display:block;font-weight:700;color:var(--red);font-size:1.25rem;margin-bottom:4px}
+
+/* maker */
+.maker-grid{display:grid;grid-template-columns:7fr 5fr;gap:28px;align-items:start}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vid{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:#000;border:1px solid var(--line)}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vids .wide{grid-column:1/-1}
+.stack{display:flex;flex-direction:column;gap:18px}
+.stack .card .body{padding:20px}
+
+/* form */
+.formwrap{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.formcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;box-shadow:var(--shadow)}
+form fieldset{border:0;margin:0 0 8px;padding:0}
+form legend{font-size:var(--t-sm);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);padding:0;margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.f.full{grid-column:1/-1}
+label{font-weight:600;font-size:var(--t-sm);color:var(--ink)}
+label small{font-weight:400;color:var(--mute)}
+.req::after{content:" *";color:var(--red)}
+input[type=text],input[type=email],input[type=tel],select,textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid #9aa8b6;border-radius:var(--r-s);padding:11px 12px;min-height:44px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid #9ECDF3;outline-offset:0;border-color:var(--navy3)}
+input[type=file]{font:inherit;font-size:var(--t-sm);padding:8px 0}
+.f .hint{font-size:var(--t-meta);color:var(--mute)}
+.f.bad input,.f.bad select,.f.bad textarea{border-color:var(--red);background:#fff7f7}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:var(--t-sm);color:var(--mute);margin:8px 0 22px}
+.chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--red)}
+.msg{display:none;margin-top:16px;padding:14px 16px;border-radius:var(--r-s);font-weight:500}
+.msg.ok{display:block;background:#EAF6EE;color:#14532d;border:1px solid #b6e0c4}
+.msg.err{display:block;background:var(--tint);color:#7f1d1d;border:1px solid #efc2c0}
+
+/* faq */
+.faq-list{max-width:900px}
+details{border:1px solid var(--line);border-radius:var(--r);background:#fff;margin-bottom:12px;transition:border-color .25s}
+details[open]{border-color:var(--navy3);box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:18px 56px 18px 22px;font-weight:600;color:var(--navy);position:relative;min-height:56px;font-size:1.05rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:400;color:var(--red);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{margin:0;padding:0 22px 20px;color:var(--mute);max-width:none}
+
+/* final */
+.final{position:relative;color:#fff;padding:110px 0;overflow:hidden;background:var(--navy2)}
+.final .film.bg{opacity:.45}
+.final::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,31,55,.94) 0,rgba(6,31,55,.7) 55%,rgba(6,31,55,.45) 100%)}
+.final .wrap{position:relative;z-index:2}
+.final .eyebrow{color:var(--red2)}
+.final h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;margin:0 0 16px;max-width:20ch;color:#fff;text-wrap:balance}
+.final p{font-size:var(--t-lg);color:var(--on-dark);max-width:56ch;margin:0 0 26px}
+.final .cta{display:flex;flex-wrap:wrap;gap:12px}
+.updated{font-size:var(--t-sm);color:var(--on-dark-2);margin-top:34px;max-width:80ch;border-top:1px solid var(--rule-dark);padding-top:18px}
+
+/* ===== footer (same as the Resources page) ===== */
+footer.site{background:var(--navy2);color:var(--on-dark-2);padding:76px 0 0;border-top:1px solid var(--rule-dark)}
+footer .cols{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:36px}
+footer .brand p{font-size:var(--t-sm);line-height:1.6;color:var(--on-dark-2);max-width:34ch;margin:18px 0 0}
+footer .logo{background:#fff;padding:13px 18px;border-radius:var(--r-s);display:inline-flex}
+footer h4{margin:0 0 16px;color:#fff;font-size:1rem;font-weight:600}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+footer ul a{color:var(--on-dark-2);text-decoration:none;font-size:var(--t-sm);display:inline-block;padding:6px 0;min-height:32px}
+footer ul a:hover{color:#fff;text-decoration:underline}
+footer .low{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:36px;margin-top:46px;padding-top:34px;border-top:1px solid var(--rule-dark)}
+footer .legal{margin-top:34px;padding:22px 0 30px;border-top:1px solid var(--rule-dark);font-size:var(--t-meta);color:var(--on-dark-3)}
+
+@media (min-width:992px) and (max-width:1199.98px){nav.main a{padding:10px 9px;font-size:.875rem}nav.main a.btn-red{margin-left:4px}}
+@media (max-width:991.98px){
+  .menu-btn{display:inline-flex;align-items:center}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 24px 18px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:2px}
+  nav.main a.btn-red{margin:8px 0 0;text-align:center}
+  .hero-grid,.formwrap,.maker-grid,.cmp-grid,.guide{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  footer .cols,footer .low{grid-template-columns:repeat(4,1fr)}
+  footer .brand{grid-column:1/-1}
+  nav.index{top:72px}
+  .sec{padding:64px 0}
+}
+@media (max-width:767.98px){
+  footer .cols,footer .low{grid-template-columns:repeat(2,1fr)}
+  .cards,.cards.two{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .vids{grid-template-columns:1fr}
+  .vid{aspect-ratio:16/10}
+  .formcard{padding:22px}
+}
+@media (max-width:575.98px){
+  .logo img{height:28px}
+  .btn{width:100%}
+  .hero .cta,.final .cta{flex-direction:column}
+  .tabs{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .topbar .wrap{gap:16px}
+}
+@media (max-width:359.98px){footer .cols,footer .low{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== retail page additions ===== */
+.facts{display:flex;flex-wrap:wrap;gap:8px 10px;margin:22px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--rule-dark);background:rgba(255,255,255,.04);color:var(--on-dark);font-size:var(--t-sm);padding:7px 13px;border-radius:99px}
+.byline{font-size:var(--t-meta);color:var(--on-dark-3);margin:22px 0 0;max-width:none;line-height:1.6}
+.hero .byline{font-size:var(--t-meta)}
+.split{display:grid;grid-template-columns:6fr 5fr;gap:56px;align-items:center}
+.split.flip{grid-template-columns:5fr 7fr}
+.split .sec-head{margin-bottom:26px}
+.ph{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#e9edf1;box-shadow:var(--shadow)}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover}
+.ph.r45{aspect-ratio:5/4}.ph.r43{aspect-ratio:4/3}.ph.r169{aspect-ratio:16/9}.ph.r1610{aspect-ratio:16/10}
+.pts{display:grid;gap:12px;margin:6px 0 20px;padding:0;list-style:none}
+.pts li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:var(--r-s);padding:14px 18px;color:var(--mute);box-shadow:var(--shadow)}
+.pts li b{display:block;color:var(--navy);font-size:var(--t-lg);font-weight:600}
+.big-note{font-size:var(--t-lg);color:var(--navy);font-weight:500;max-width:60ch;margin-top:8px}
+.how{display:grid;grid-template-columns:5fr 7fr;gap:52px;align-items:start}
+.flow{list-style:none;margin:0 0 22px;padding:0;counter-reset:f;position:relative}
+.flow::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.flow li{counter-increment:f;position:relative;padding:4px 0 22px 64px;color:var(--mute)}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:counter(f);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center;box-shadow:0 0 0 6px #fff}
+.sec.soft .flow li::before{box-shadow:0 0 0 6px var(--soft)}
+.flow li b{display:block;color:var(--navy);font-size:var(--t-lg);font-weight:600;margin-bottom:2px}
+.cards.mach{grid-template-columns:repeat(2,1fr)}
+.card .media.pad2{background:#f4f6f8;display:grid;place-items:center}
+.card .media.pad2 img{width:auto;height:100%;object-fit:contain}
+.tag{display:inline-block;margin-bottom:8px}
+.ph .live{left:12px;top:12px}
+.sel{display:grid;grid-template-columns:7fr 5fr;gap:30px;align-items:start}
+.checks{list-style:none;margin:0;padding:0;counter-reset:c;display:grid;gap:12px}
+.checks li{counter-increment:c;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px 16px 70px;position:relative;color:var(--mute);box-shadow:var(--shadow)}
+.checks li::before{content:counter(c);position:absolute;left:18px;top:14px;width:36px;height:36px;border-radius:var(--r-s);background:var(--tint);color:var(--red);font-weight:700;font-size:1.15rem;display:grid;place-items:center}
+.checks li b{display:block;color:var(--navy);font-weight:600;font-size:var(--t-lg)}
+.panel ul{margin:0 0 14px;padding-left:20px;color:var(--mute)}
+.panel ul li{margin-bottom:8px}
+.panel ul b{color:var(--navy)}
+.panel h3{margin-top:0}
+.panel .ph{margin:0 0 18px}
+.trio{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px;align-items:start}
+.trial{display:grid;grid-template-columns:7fr 5fr;gap:30px;align-items:start}
+.t4{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;counter-reset:t}
+.t4 li{counter-increment:t;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;color:var(--mute);box-shadow:var(--shadow)}
+.t4 li::before{content:"0" counter(t);display:block;color:var(--red);font-weight:700;font-size:1.4rem;margin-bottom:4px;letter-spacing:.02em}
+.t4 li b{display:block;color:var(--navy);font-size:var(--t-lg);font-weight:600}
+.made .body{padding:22px}
+.made p{margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:0;margin:0 0 20px;padding:0;list-style:none;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.formlist{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.formlist li{padding-left:28px;position:relative;color:var(--ink)}
+.formlist li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+.stat-table th:first-child,.stat-table td:first-child{white-space:nowrap}
+.scroll-hint{display:none}.tbl+.note{margin-top:20px}
+@media (max-width:991.98px){
+  .split,.split.flip,.how,.sel,.trial,.trio{grid-template-columns:1fr}
+  .cards.mach{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767.98px){
+  .cards.mach{grid-template-columns:1fr}
+  .t4{grid-template-columns:1fr}
+}
+
+/* booklet page */
+.two-up{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start}
+.two-up .tbl{margin:0}
+.mini{min-width:0 !important}
+.sel>*,.two-up>*,.how>*,.trial>*,.split>*{min-width:0}
+.sel .tbl table{min-width:420px}
+.ph.r1x1{aspect-ratio:1/1}
+.card .media.fit{background:#f4f6f8}
+.card .media.fit img{object-fit:contain}
+@media (max-width:991.98px){.two-up{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap"><a href="https://zjgaofu.en.alibaba.com/">Alibaba store</a><a href="/contact/">Contact</a></div></div>
+<header class="site"><div class="wrap"><a class="logo" href="/" aria-label="SMC stapling machines by Gaofu Machinery"><img src="media/smc-logo.png" alt="SMC" width="168" height="32"></a><button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button><nav class="main" id="nav" aria-label="Primary"><ul><li><a href="/products/">Products</a></li><li><a href="/applications/" aria-current="page">Applications</a></li><li><a href="/resources/">Resources</a></li><li><a href="/production/">Factory &amp; OEM</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a class="btn btn-red" href="/request-a-quote/">Request a Quote</a></li></ul></nav></div><div class="progress" id="prog"></div></header>
+
+
+<main>
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap">
+    <ol class="crumb" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li><a href="/applications/">Applications</a></li><li aria-current="page">Printing &amp; Booklet Binding</li></ol>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Printing and booklets</span>
+        <h1>Booklet Stapling Machine for Print Shops and Brochure Work</h1>
+        <p>A booklet stapling machine fastens folded sheets along the center spine to finish brochures, catalogs and magazines. The right machine depends on booklet size, paper thickness, staple spacing and daily volume. In this guide, you will see how saddle and flat stapling differ, which SMC model suits each, and what to send for a quote.</p>
+        <p>This page covers industrial booklet, brochure and catalog staplers, not folding or cutting machines.</p>
+        <ul class="facts"><li>Saddle and flat stapling</li><li>Two-head models</li></ul>
+        <div class="cta">
+          <a class="btn btn-red" href="#quote-form">Request a Quote</a>
+          <a class="btn btn-ghost" href="/resources/download-catalog/">Download Catalog</a>
+        </div>
+        <p class="byline">Written by [author name] · Technical review: [factory engineer, to be confirmed] · Last updated: December 2026</p>
+      </div>
+      <div>
+        <div class="player reel" id="reel">
+          <video class="film on" muted loop playsinline preload="metadata" poster="media/saddle-stitching-booklets-poster.jpg" data-src="media/saddle-stitching-booklets.mp4" aria-label="Booklets being stitched on the fold by a saddle stapler"></video>
+          <video class="film" muted loop playsinline preload="none" poster="media/saddle-stapler-heads-poster.jpg" data-src="media/saddle-stapler-heads.mp4" aria-label="Close view of the two stapling heads on a saddle stapler"></video>
+          <video class="film" muted loop playsinline preload="none" poster="media/jh009-flat-stapling-poster.jpg" data-src="media/jh009-flat-stapling.mp4" aria-label="JH-009 automatic double head stapler working"></video>
+          <span class="rec"><i></i>Machine in motion</span>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Machine clips">
+          <button class="tab" role="tab" aria-selected="true"><b>Saddle stitching</b><span>Booklet on the saddle</span></button>
+          <button class="tab" role="tab" aria-selected="false"><b>Two heads</b><span>Staples on the fold</span></button>
+          <button class="tab" role="tab" aria-selected="false"><b>JH-009</b><span>Flat stapling</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="index" aria-label="On this page"><div class="wrap">
+  <a href="#the-job">The job</a>
+  <a href="#applications">Applications</a>
+  <a href="#how-it-works">How it works</a>
+  <a href="#flat-vs-saddle">Flat vs saddle</a>
+  <a href="#machines">Machines</a>
+  <a href="#capacity">Capacity</a>
+  <a href="#selection-guide">Selection guide</a>
+  <a href="#test-first">Test first</a>
+  <a href="#quote-form">Request a quote</a>
+  <a href="#faq">Questions</a>
+</div></nav>
+
+<!-- 2. THE PROBLEM -->
+<section class="sec" id="the-job">
+  <div class="wrap split">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow">The job</span>
+        <h2>Where Hand Stapling Falls Short on Booklet Runs</h2>
+        <p class="lead">A few copies are easy to staple by hand. A long run is not. Staples drift off the fold, the two staples sit at different distances from the ends, and pages work loose at the cover. Every faulty copy costs finishing time and paper.</p>
+      </div>
+      <p class="big-note">A booklet binding machine takes over this single step. Printing, folding and trimming stay on your other equipment.</p>
+    </div>
+    <div class="ph r169"><video  muted loop playsinline preload="metadata" poster="media/booklet-output-tray-poster.jpg" data-src="media/booklet-output-tray.mp4" aria-label="Stitched booklets leaving the saddle stapler"></video><span class="live"><i></i>Working</span></div>
+  </div>
+</section>
+
+<!-- 3. APPLICATIONS -->
+<section class="sec soft" id="applications">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Where it is used</span>
+      <h2>Common Uses of a Booklet Stapling Machine</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="media"><video  muted loop playsinline preload="none" poster="media/booklet-feed-side-poster.jpg" data-src="media/booklet-feed-side.mp4" aria-label="A folded catalog fed onto the saddle"></video><span class="live"><i></i>Working</span></div>
+        <div class="body">
+          <h3>Brochures and product catalogs</h3>
+          <p>Folded promotional sheets and product information need a clean spine. A brochure stapler machine sets staples on the fold. Longer catalogs add sheets, so paper weight matters.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media fit"><img src="media/saddle-plate-view.jpg" alt="Electric riding stapler with its flat saddle plate" width="800" height="700" loading="lazy"></div>
+        <div class="body">
+          <h3>Magazines and manuals</h3>
+          <p>Our saddle model is listed for magazines, catalogs and booklets. Regular publications and instruction manuals need the same staple position on every copy.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><video  muted loop playsinline preload="none" poster="media/booklet-stack-bench-poster.jpg" data-src="media/booklet-stack-bench.mp4" aria-label="Finished catalogs stacked beside the saddle stapler"></video><span class="live"><i></i>Working</span></div>
+        <div class="body">
+          <h3>Booklet stapling for print shops</h3>
+          <p>A booklet stapler for printing shops suits short and repeat runs finished in-house. Send your page count and paper weight, and we check capacity first.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section class="sec" id="how-it-works">
+  <div class="wrap how">
+    <div>
+      <div class="ph r45"><video  muted loop playsinline preload="none" poster="media/booklet-seat-saddle-poster.jpg" data-src="media/booklet-seat-saddle.mp4" aria-label="Folded booklet resting astride the saddle"></video><span class="live"><i></i>Working</span></div>
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:28px">
+        <span class="eyebrow">Step by step</span>
+        <h2>How a Saddle Stitch Stapler Works on a Booklet</h2>
+        <p class="lead">Saddle stitching takes five steps.</p>
+      </div>
+      <ol class="flow">
+        <li><b>Fold and nest.</b>Fold each printed sheet in half. Place the folded sheets inside the cover.</li>
+        <li><b>Seat the booklet.</b>Rest it astride the saddle, fold line along the top edge.</li>
+        <li><b>Match the heads.</b>The two heads sit at the spacing set for your order, so both staples fall on the spine.</li>
+        <li><b>Stitch the fold.</b>The staples pass through the fold and close inside the spine.</li>
+        <li><b>Inspect the first copies.</b>Check staple position, leg bend and the cover edge before the run.</li>
+      </ol>
+      <div class="linklist"><a href="/resources/videos/">Watch machine videos</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. FLAT VERSUS SADDLE -->
+<section class="sec soft" id="flat-vs-saddle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Two methods</span>
+      <h2>Saddle Stitching or Flat Stapling for Booklets</h2>
+      <p class="lead">The methods differ in where the staple enters and in what state the sheets are in.</p>
+    </div>
+    <div class="tbl"><table class="stat-table">
+      <thead><tr><th>Feature</th><th>Saddle stitching</th><th>Flat stapling</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Staple position</th><td>Through the center fold</td><td>Through flat sheets near one edge</td></tr>
+        <tr><th scope="row">Sheets</th><td>Folded and nested</td><td>Flat, unfolded</td></tr>
+        <tr><th scope="row">Typical work</th><td>Booklets, brochures, magazines</td><td>Reports, forms, document sets</td></tr>
+        <tr><th scope="row">SMC line</th><td>Electric riding (saddle) stapler</td><td>JH-009 and electric staplers</td></tr>
+      </tbody></table></div>
+    <p class="note">"Saddle" describes the method. "Double head" describes the head count. A flat stapler cannot stitch through a fold, and a two-head machine does so only if it is built for it.</p>
+    <div class="linklist" style="margin-top:18px"><a href="/applications/office-document-binding/">Office and document binding</a></div>
+  </div>
+</section>
+
+<!-- 6. MACHINES -->
+<section class="sec" id="machines">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our machines</span>
+      <h2>Two Machines for Booklet and Brochure Work</h2>
+    </div>
+    <div class="cards mach">
+      <article class="card">
+        <div class="media fit"><img src="media/riding-stapler-front.jpg" alt="SMC electric riding stapler seen from the front with two stapling heads" width="660" height="512" loading="lazy"></div>
+        <div class="body">
+          <span class="eyebrow">Saddle stitching</span>
+          <h3>Electric riding (saddle) stapler</h3>
+          <p>The folded sheets rest astride the saddle, and the staples pass through the fold. Two heads match the usual two-staple spine, driven by a 40 W motor on 110–220 V. This saddle stitch booklet machine is listed at up to 120 cycles per minute. Staple size and head spacing are set on request.</p>
+          <div class="links"><a href="/products/electric-riding-stapler/">See the electric riding stapler</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media pad2"><img src="media/jh-009-side.jpg" alt="JH-009 automatic double head stapler" width="800" height="700" loading="lazy"></div>
+        <div class="body">
+          <span class="eyebrow">Flat stapling</span>
+          <h3>JH-009 automatic double head stapler</h3>
+          <p>A compact machine with two fixed heads. It sets two 24/6 staples per cycle on 12 W and 110–220 V, at up to 60 cycles per minute. It suits flat-stapled booklets and sets that always take two staples at the same spacing. Stitching through a fold is not confirmed, so we do not recommend it for saddle work.</p>
+          <div class="links"><a href="/products/automatic-double-head-stapler/">See the JH-009</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. CAPACITY -->
+<section class="sec soft" id="capacity">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Size and capacity</span>
+      <h2>Booklet Size and Sheet Capacity for a Booklet Stapling Machine</h2>
+      <p class="lead">Capacity depends on sheets, not pages. One folded sheet carries four pages.</p>
+    </div>
+    <div class="two-up">
+      <div class="tbl"><table class="mini">
+        <thead><tr><th>Pages</th><th>Folded sheets</th></tr></thead>
+        <tbody><tr><td>16</td><td>4</td></tr><tr><td>32</td><td>8</td></tr><tr><td>48</td><td>12</td></tr></tbody></table></div>
+      <p class="big-note" style="margin:0">A separate cover adds one sheet. Finished size is half the flat sheet: an A3 sheet makes an A4 booklet, and an A4 sheet makes an A5 booklet.</p>
+    </div>
+    <div class="tbl" style="margin-top:28px"><table class="stat-table">
+      <thead><tr><th>Feature</th><th>Riding stapler</th><th>JH-009</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Method</th><td>Saddle</td><td>Flat</td></tr>
+        <tr><th scope="row">Heads</th><td>2, spacing on request</td><td>2, fixed spacing</td></tr>
+        <tr><th scope="row">Staples</th><td>On request</td><td>24/6</td></tr>
+        <tr><th scope="row">Listed speed</th><td>Up to 120 cycles per minute</td><td>Up to 60 cycles per minute</td></tr>
+        <tr><th scope="row">Sheet capacity</th><td>Confirmed on your sample</td><td>Confirmed on your sample</td></tr>
+      </tbody></table></div>
+    <p class="note">SMC does not publish one maximum sheet count for these models. Paper weight, coating and cover stock change the stack thickness, so we confirm capacity on your sample before you order. Listed speeds are machine maximums, not booklets per hour, because loading and positioning set real output.</p>
+    <div style="margin-top:24px"><a class="btn btn-red" href="#quote-form">Check Booklet Compatibility</a></div>
+  </div>
+</section>
+
+<!-- 8. SELECTION GUIDE -->
+<section class="sec" id="selection-guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Before you choose</span>
+      <h2>Choosing a Booklet Binding Machine</h2>
+      <p class="lead">Match the machine to the job first.</p>
+    </div>
+    <div class="sel">
+      <div>
+        <div class="tbl"><table class="stat-table">
+          <thead><tr><th>Your job</th><th>Suggested machine</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Stitching folded booklets, brochures or catalogs</th><td>Electric riding stapler</td></tr>
+            <tr><th scope="row">Two staples at fixed spacing on flat sets</th><td>JH-009</td></tr>
+            <tr><th scope="row">Heavy covers or unusual sizes</th><td>Send a sample for review</td></tr>
+          </tbody></table></div>
+        <p class="big-note" style="margin-top:22px">Before you ask for a quote, gather finished size, folded sheet count, paper weight, cover stock, staple spacing and daily volume.</p>
+      </div>
+      <div class="panel">
+        <h3>Staples and spacing</h3>
+        <div class="ph r169" style="margin-top:14px"><img src="media/staples-strips.jpg" alt="Galvanized U-shaped staple strips" width="750" height="228" loading="lazy"></div>
+        <p>The legs must pass through the whole stack and close cleanly. The JH-009 takes 24/6 staples. For the riding stapler, staple size is confirmed for each order. Both machines run on 110–220 V.</p>
+        <div class="linklist"><a href="/products/staples/">Find compatible staples</a><a href="/production/support/">Support after delivery</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. TEST FIRST -->
+<section class="sec soft" id="test-first">
+  <div class="wrap trial">
+    <div>
+      <div class="sec-head" style="margin-bottom:28px">
+        <span class="eyebrow">Test first</span>
+        <h2>Test Your Booklet Before You Order</h2>
+        <p class="lead">A test on your own paper confirms staple position, penetration and the spine. Photos or a folded sample are a good start. We confirm sample terms and timing with your request.</p>
+      </div>
+      <ol class="t4">
+        <li><b>Send the job.</b>Share page count, paper weight and finished size.</li>
+        <li><b>Request a test video.</b>We show the suggested model on your material.</li>
+        <li><b>Review the spine.</b>Check staple position, leg bend and the cover edge.</li>
+        <li><b>Order one machine first.</b>Review a standard unit before a larger order.</li>
+      </ol>
+      <a class="btn btn-red" href="#quote-form">Request a Sample Test</a>
+    </div>
+    <article class="card made">
+      <div class="media"><img src="media/parts-store-floor.jpg" alt="Gaofu Machinery parts store with white machine housings and blue crates" width="1200" height="900" loading="lazy"></div>
+      <div class="body">
+        <h3>Built in Ruian, Wenzhou</h3>
+        <p>SMC machines come from Wenzhou Gaofu Machinery Equipment Co., Ltd. in Ruian City, Zhejiang. OEM service, design service and buyer labels are available.</p>
+        <div class="links"><a href="/production/manufacturing-factory/">Visit manufacturing and factory</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 10. QUOTE FORM -->
+<section class="sec" id="quote-form">
+  <div class="wrap">
+    <div class="formwrap">
+      <div class="sec-head" style="margin:0">
+        <span class="eyebrow">Request a quote</span>
+        <h2>Request a Quote for Your Booklet Stapling Machine</h2>
+        <p class="lead">Only your name and email are required. These details help our team check machine compatibility, staple spacing, paper capacity and electrical requirements before recommending a model.</p>
+        <ul class="formlist">
+          <li>Finished booklet size and page count</li>
+          <li>Paper weight and cover stock</li>
+          <li>Staple method: saddle or flat</li>
+          <li>Output needed per day</li>
+          <li>Voltage and destination country</li>
+        </ul>
+      </div>
+      <div class="formcard">
+        <form id="qf" novalidate>
+          <div class="grid2">
+            <div class="f"><label class="req" for="f-name">Name</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
+            <div class="f"><label class="req" for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+            <div class="f full"><label for="f-phone">WhatsApp</label><input type="tel" id="f-phone" name="phone" autocomplete="tel"></div>
+            <div class="f full"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+            <div class="f full"><label for="f-file">Photo or sample upload</label><input type="file" id="f-file" name="attachment" accept="image/*"></div>
+          </div>
+          <button class="btn btn-red" type="submit">Send My Quote Request</button>
+          <div id="qmsg" class="msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. FAQ -->
+<section class="sec soft" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Questions</span>
+      <h2>Booklet Stapling Machine Questions</h2>
+    </div>
+    <div class="faq-list">
+      <details open><summary>What is a booklet stapling machine?</summary><p>It is an industrial stapler that fastens a booklet along its center fold, with two heads setting the staples on the spine. Print shops use it to finish brochures, magazines, manuals and catalogs with the same staple position every time.</p></details>
+      <details><summary>What is a saddle stitch booklet machine?</summary><p>It stitches through the center fold of nested sheets. The folded booklet rests astride a saddle, and the staples pass through the spine. SMC's electric riding stapler works this way, with two heads and a 40 W motor on 110–220 V.</p></details>
+      <details><summary>How many sheets can a booklet stapling machine staple?</summary><p>It depends on paper weight, coating and cover stock, so a single page count would mislead. Each folded sheet adds four pages. Send your page count, paper weight and finished size, and we confirm capacity on your own sample before you order.</p></details>
+      <details><summary>Is a brochure stapler machine the same as a booklet stapler?</summary><p>Mostly, yes. A brochure is a short folded booklet, and it is stitched along the fold in the same way. Send the folded size and sheet count, and we match the head spacing and the model to your work before you order.</p></details>
+      <details><summary>Can a double-head stapler staple booklets?</summary><p>Not automatically. Double head describes the head count, while saddle describes the method. Only a machine built to stitch through a fold suits folded booklets. At SMC, the JH-009 is for flat stapling, and the riding stapler is for work on the fold.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FINAL CTA -->
+<section class="final">
+  <video class="film bg on" muted loop playsinline preload="none" poster="media/factory-parts-pan-poster.jpg" data-src="media/factory-parts-pan.mp4" aria-hidden="true"></video>
+  <div class="wrap">
+    <span class="eyebrow">Next step</span>
+    <h2>Get a Machine Recommendation for Your Booklets</h2>
+    <p>Share your booklet size, page count, paper weight and daily volume. We will suggest a model, price and delivery time.</p>
+    <div class="cta"><a class="btn btn-red" href="#quote-form">Request a Quote</a><a class="btn btn-ghost" href="/resources/download-catalog/">Download Catalog</a></div>
+    <div class="linklist" style="margin-top:22px"><a href="/contact/" style="color:var(--link-dark)">Contact our team</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div class="brand"><a class="logo" href="/" aria-label="SMC"><img src="media/smc-logo.png" alt="SMC" width="168" height="32"></a><p>Gaofu Machinery makes industrial stapling machines in Wenzhou, China, for packaging, printing and document binding.</p></div>
+    <div><h4>Products</h4><ul>
+      <li><a href="/products/electric-stapler/">Electric Stapler</a></li>
+      <li><a href="/products/pneumatic-stapler/">Pneumatic Stapler</a></li>
+      <li><a href="/products/box-stapler/">Box Stapler</a></li>
+      <li><a href="/products/electric-riding-stapler/">Electric Riding (Saddle) Stapler</a></li>
+      <li><a href="/products/electric-hollow-double-head/">Electric Hollow Double Head Stapler</a></li>
+      <li><a href="/products/automatic-double-head-stapler/">Automatic Double Head Stapler</a></li>
+      <li><a href="/products/heavy-duty-stapler/">Heavy Duty Stapler</a></li>
+      <li><a href="/products/staples/">Staples</a></li>
+    </ul></div>
+    <div><h4>Applications</h4><ul>
+      <li><a href="/applications/retail-packaging-header-cards/">Retail Packaging &amp; Header Cards</a></li>
+      <li><a href="/applications/printing-booklet-binding/">Printing &amp; Booklet Binding</a></li>
+      <li><a href="/applications/office-document-binding/">Office &amp; Document Binding</a></li>
+      <li><a href="/applications/carton-box-closing/">Carton &amp; Box Closing</a></li>
+    </ul></div>
+    <div><h4>Resources</h4><ul>
+      <li><a href="/resources/guides/">Guides</a></li>
+      <li><a href="/resources/videos/">Videos</a></li>
+      <li><a href="/resources/blog/">Blog / News</a></li>
+      <li><a href="/resources/faq/">FAQ</a></li>
+      <li><a href="/resources/case-studies/">Case Studies</a></li>
+      <li><a href="/resources/download-catalog/">Download Catalog</a></li>
+      <li><a href="/resources/certifications-trade/">Certifications &amp; Trade</a></li>
+    </ul></div>
+    <div><h4>Factory &amp; OEM</h4><ul>
+      <li><a href="/production/manufacturing-factory/">Manufacturing &amp; Factory</a></li>
+      <li><a href="/production/quality-control/">Quality Control</a></li>
+      <li><a href="/production/oem-odm-service/">OEM / ODM Service</a></li>
+      <li><a href="/production/wholesale-distributors/">Wholesale &amp; Distributors</a></li>
+      <li><a href="/production/shipping-moq-payment/">Shipping, MOQ &amp; Payment</a></li>
+      <li><a href="/production/support/">Support</a></li>
+    </ul></div>
+  </div>
+  <div class="low">
+    <div></div>
+    <div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/request-a-quote/">Request a Quote</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+  </div>
+  <div class="legal">© 2026 Wenzhou Gaofu Machinery Equipment Co., Ltd.</div>
+</div></footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* mobile menu */
+  var mb=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
+
+  /* scroll progress */
+  var prog=document.getElementById('prog');
+  function onScroll(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;prog.style.width=(m>0?(h.scrollTop/m*100):0)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* lazy video: load source when near view, play only when visible */
+  var vids=[].slice.call(document.querySelectorAll('video[data-src]'));
+  function load(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src;}}
+  var vio=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){
+    var v=e.target;
+    if(e.isIntersecting){load(v);v._vis=true;if(!reduce&&(!v.classList.contains('film')||v.classList.contains('on'))){var p=v.play();if(p&&p.catch)p.catch(function(){});}}
+    else{v._vis=false;v.pause();}
+  });},{rootMargin:'200px 0px',threshold:0.15}):null;
+  vids.forEach(function(v){if(vio)vio.observe(v);else load(v);});
+
+  /* hero reel */
+  var reel=document.getElementById('reel'),films=[].slice.call(reel.querySelectorAll('.film')),tabs=[].slice.call(document.querySelectorAll('.tab')),cur=0,timer;
+  function show(i){
+    cur=i;
+    films.forEach(function(f,k){
+      var on=k===i;f.classList.toggle('on',on);
+      if(on){load(f);if(!reduce){var p=f.play();if(p&&p.catch)p.catch(function(){});}}else{f.pause();}
+    });
+    tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i?'true':'false');});
+  }
+  tabs.forEach(function(t,k){t.addEventListener('click',function(){show(k);restart();});});
+  function restart(){clearTimeout(timer);if(reduce)return;timer=setTimeout(function(){show((cur+1)%films.length);restart();},7000);}
+  restart();
+
+  /* index bar highlight */
+  var links=[].slice.call(document.querySelectorAll('nav.index a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function hi(){var y=window.scrollY+170,idx=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)idx=i;});links.forEach(function(a,i){a.classList.toggle('cur',i===idx);});}
+  window.addEventListener('scroll',hi,{passive:true});hi();
+
+  /* quote form */
+  var f=document.getElementById('qf'),msg=document.getElementById('qmsg');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var bad=false;
+    [].slice.call(f.querySelectorAll('[required]')).forEach(function(el){
+      var ok=el.type==='checkbox'?el.checked:(el.value.trim()!==''&&(el.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)));
+      var box=el.closest('.f');if(box)box.classList.toggle('bad',!ok);
+      if(!ok){bad=true;el.setAttribute('aria-invalid','true');}else{el.removeAttribute('aria-invalid');}
+    });
+    if(bad){msg.className='msg err';msg.textContent='Please check the highlighted fields and try again.';return;}
+    msg.className='msg ok';msg.textContent='Thank you. We will review your booklet details and reply with suitable models and pricing.';
+    f.reset();
+  });
+})();
+</script>
+</body>
+</html>
